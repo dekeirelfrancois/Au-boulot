@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz — Le Grand Test du Bureau</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="en-tete">
+    <h1>Diagnostic <span>en cours</span></h1>
+    <p class="sous-titre">
+      Répondez spontanément. La première réponse qui vous vient est
+      généralement la plus révélatrice. C'est de la science.
+    </p>
+  </header>
+
+  <main class="conteneur">
+    <section class="carte">
+      <div class="progression"><div class="barre"></div></div>
+      <p class="avancement" id="avancement">Question 1 / 15</p>
+      <h2 class="question-titre" id="question-titre"></h2>
+      <div id="reponses"></div>
+      <p class="sans-impression" style="text-align:center; color:#7a7da8; font-size:0.85rem; margin-top:16px;">
+        <a href="quiz.html" style="color:#4ecdc4;">Recommencer à zéro</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="js/questions.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

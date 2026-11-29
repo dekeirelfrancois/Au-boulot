@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Résultat — Le Grand Test du Bureau</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="en-tete">
+    <h1>Verdict <span>officiel</span></h1>
+    <p class="sous-titre">
+      Le Comité des Affaires Très Sérieuses a délibéré. Ses décisions sont
+      définitives, sans appel, et légèrement excessives.
+    </p>
+  </header>
+
+  <main class="conteneur">
+    <section class="carte">
+      <p class="note-finale" id="note-finale"></p>
+      <h2 class="grade-titre" id="grade-titre"></h2>
+      <p class="grade-texte" id="grade-texte"></p>
+
+      <div class="sans-impression">
+        <input
+          type="text"
+          id="champ-nom"
+          class="champ-nom"
+          placeholder="Votre nom pour le certificat"
+          maxlength="40"
+        />
+        <div class="actions-certificat">
+          <button class="bouton" id="bouton-certificat" type="button">Générer mon certificat</button>
+          <button class="bouton secondaire" id="bouton-imprimer" type="button">🖨️ Imprimer</button>
+          <button class="bouton secondaire" id="bouton-enregistrer" type="button">🏆 Ajouter au tableau d'honneur</button>
+        </div>
+        <p style="text-align:center; margin-top:16px;">
+          <a class="bouton secondaire" href="honneur.html">Voir le tableau d'honneur</a>
+          <a class="bouton secondaire" href="quiz.html" style="margin-left:12px;">Refaire le test</a>
+        </p>
+      </div>
+
+      <div class="certificat" id="certificat">
+        <div class="en-tete-cert">Certificat officiel</div>
+        <h3>Connerie Agréée au Bureau</h3>
+        <p>Le Comité des Affaires Très Sérieuses certifie que</p>
+        <div class="nom" id="nom-certificat"></div>
+        <p>remplit l'ensemble des conditions requises pour porter fièrement le titre de</p>
+        <p style="font-weight:800; color:#7c2d3e;" id="grade-certificat"></p>
+        <p id="note-certificat"></p>
+        <div class="signatures">
+          <span class="signature" id="date-certificat"></span>
+          <span class="signature">Dr. P. Reply-All, Président du Comité</span>
+          <span class="signature">Me. F. Fromagé, Avocat du frigo</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    Aucun remboursement possible, même en cas de contestation du verdict.
+  </footer>
+
+  <script src="js/questions.js"></script>
+  <script src="js/resultat.js"></script>
+</body>
+</html>
