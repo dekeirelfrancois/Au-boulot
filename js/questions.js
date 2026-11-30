@@ -1,315 +1,315 @@
 const QUESTIONS = [
   {
-    "q": "Un roulement chauffe anormalement et se met à bruisser. Première chose à vérifier ?",
+    "q": "Les échauffements de paliers à roulements sont, en fréquence, dominés par une cause principale. Laquelle ?",
     "answers": [
       {
-        "t": "Resserrer les boulons de fixation, ça refroidit toujours",
+        "t": "Un désalignement de l'accouplement",
         "p": 0
       },
       {
-        "t": "Augmenter la vitesse de rotation pour lui donner de l'air",
+        "t": "Un déséquilibre du rotor",
         "p": 0
       },
       {
-        "t": "La lubrification : niveau, qualité et quantité de graisse",
+        "t": "Un défaut de lubrification (excès, manque ou contamination)",
         "p": 1
       },
       {
-        "t": "L'écouter encore deux heures, pour être sûr",
+        "t": "Une surcharge électrique du moteur entraînant",
         "p": 0
       }
     ]
   },
   {
-    "q": "Pourquoi utilise-t-on une clé dynamométrique pour serrer un boulon ?",
+    "q": "Pour éviter le desserrage d'une liaison boulonnée soumise aux vibrations, la solution de référence est :",
     "answers": [
       {
-        "t": "Parce qu'un couple insuffisant desserre et qu'un couple excessif rompt",
+        "t": "Une précontrainte de serrage suffisante, éventuellement complétée d'un frein mécanique ou chimique",
         "p": 1
       },
       {
-        "t": "Parce que c'est plus rapide qu'une clé à molette",
+        "t": "Un écrou frein dans tous les cas, même sur assemblage statique",
         "p": 0
       },
       {
-        "t": "Pour faire dégonfler le chef d'équipe",
+        "t": "Un double écrou, toujours plus sûr qu'une précontrainte correcte",
         "p": 0
       },
       {
-        "t": "Parce que le boulon apprécie la régularité du geste",
+        "t": "Du frein filet fort sur un assemblage périodiquement démontable",
         "p": 0
       }
     ]
   },
   {
-    "q": "Dans quelle unité exprime-t-on un couple de serrage ?",
+    "q": "Un moteur fournit 15 kW à 1 450 tr/min. Le couple disponible à l'arbre est d'environ :",
     "answers": [
       {
-        "t": "Le newton (N)",
+        "t": "10 N·m",
         "p": 0
       },
       {
-        "t": "Le newton par seconde (N/s)",
+        "t": "700 N·m",
         "p": 0
       },
       {
-        "t": "Le newton-kilomètre, pour les longs boulons",
+        "t": "1 000 N·m",
         "p": 0
       },
       {
-        "t": "Le newton-mètre (N·m)",
+        "t": "100 N·m",
         "p": 1
       }
     ]
   },
   {
-    "q": "En hydraulique, qu'est-ce qui détermine la force d'un vérin ?",
+    "q": "Dans un circuit hydraulique, c'est le débit fourni par la pompe qui détermine :",
     "answers": [
       {
-        "t": "Le débit de la pompe",
+        "t": "La force développée par le vérin",
         "p": 0
       },
       {
-        "t": "La pression, multipliée par la surface du piston",
+        "t": "La vitesse de déplacement du vérin",
         "p": 1
       },
       {
-        "t": "La longueur du flexible",
+        "t": "La pression de tarage du limiteur",
         "p": 0
       },
       {
-        "t": "La couleur de l'huile",
+        "t": "La cylindrée de la pompe",
         "p": 0
       }
     ]
   },
   {
-    "q": "Un vérin pousse moins fort que prévu, mais sa vitesse est normale. Cause la plus probable ?",
+    "q": "Le rôle du limiteur de pression d'un circuit hydraulique est de :",
     "answers": [
       {
-        "t": "Le débit est trop faible",
+        "t": "Maintenir une pression constante dans tout le réseau",
         "p": 0
       },
       {
-        "t": "L'huile est fatiguée et veut se reposer",
+        "t": "Stocker l'énergie sous forme de pression",
         "p": 0
       },
       {
-        "t": "Une pression insuffisante ou une fuite interne",
+        "t": "Protéger le circuit en dérivant au réservoir le débit au-delà du réglage",
         "p": 1
       },
       {
-        "t": "Le vérin a la flemme, il faut le motiver",
+        "t": "Réduire la vitesse du récepteur en cas de surcharge",
         "p": 0
       }
     ]
   },
   {
-    "q": "À quoi sert principalement la lubrification d'un mécanisme ?",
+    "q": "Sur le spectre vibratoire d'une ligne d'arbre désalignée, on observe typiquement :",
     "answers": [
       {
-        "t": "Faire joli sur les plans de graissage",
+        "t": "Une raie unique à la fréquence d'alimentation du réseau",
         "p": 0
       },
       {
-        "t": "Boucher les trous de fabrication",
+        "t": "Un plancher de bruit relevé sans raie marquée",
         "p": 0
       },
       {
-        "t": "Donner une odeur professionnelle à l'atelier",
+        "t": "Un glissement accru du rotor d'entraînement",
         "p": 0
       },
       {
-        "t": "Réduire le frottement et l'usure, et évacuer la chaleur",
+        "t": "Des raies marquées à 1× et surtout 2× la fréquence de rotation",
         "p": 1
       }
     ]
   },
   {
-    "q": "Un accouplement mal aligné provoque typiquement…",
+    "q": "Le sur-graissage d'un roulement provoque :",
     "answers": [
       {
-        "t": "Des vibrations et une usure prématurée des roulements",
+        "t": "Un échauffement par barattage de l'excès de graisse",
         "p": 1
       },
       {
-        "t": "Une amélioration mesurable du rendement",
+        "t": "Une baisse de température grâce au film lubrifiant épaissi",
         "p": 0
       },
       {
-        "t": "Rien, tant que ça tourne",
+        "t": "Une augmentation du jeu radial mesurable",
         "p": 0
       },
       {
-        "t": "Une jolie harmonique qui met de l'ambiance",
+        "t": "Aucun effet tant que la graisse reste propre",
         "p": 0
       }
     ]
   },
   {
-    "q": "Avant toute intervention sur un équipement, la première chose à faire est…",
+    "q": "Pour une liaison boulonnée soumise à des charges alternées, on cherche à :",
     "answers": [
       {
-        "t": "Travailler vite pour limiter l'arrêt de production",
+        "t": "Limiter la précontrainte pour préserver le filetage en fatigue",
         "p": 0
       },
       {
-        "t": "La consignation de l'énergie (électrique, hydraulique, pneumatique)",
+        "t": "Obtenir une précontrainte élevée et contrôlée afin de minimiser la variation de contrainte dans le boulon",
         "p": 1
       },
       {
-        "t": "Mettre des gants fins, ça suffit",
+        "t": "Serrer jusqu'à un léger allongement plastique, systématiquement",
         "p": 0
       },
       {
-        "t": "Demander au collègue s'il pense que c'est éteint",
+        "t": "Remplacer le contrôle du couple par un comptage de tours",
         "p": 0
       }
     ]
   },
   {
-    "q": "Pour intervenir sous une charge levée (plateau, pont…), on utilise…",
+    "q": "Un vérin double effet avance lentement alors que la pression en régime est conforme. Cause la plus probable :",
     "answers": [
       {
-        "t": "Un bout de bois trouvé à côté, bien solide",
+        "t": "Un limiteur de pression réglé trop haut",
         "p": 0
       },
       {
-        "t": "La confiance en la technologie",
+        "t": "Un accumulateur hydraulique déchargé",
         "p": 0
       },
       {
-        "t": "Un collègue posté en dessous, pour tenir au cas où",
+        "t": "Un filtre colmaté sur la ligne de refoulement",
         "p": 0
       },
       {
-        "t": "Des béquilles de sécurité ou des cales homologuées",
+        "t": "Une fuite interne entre les deux chambres (joint de piston usé)",
         "p": 1
       }
     ]
   },
   {
-    "q": "Une courroie ou une chaîne trop tendue provoque…",
+    "q": "Un accouplement élastique entre deux arbres sert principalement à :",
     "answers": [
       {
-        "t": "L'usure accélérée des roulements et de la courroie elle-même",
+        "t": "Compenser les désalignements résiduels et découpler les chocs torsionnels",
         "p": 1
       },
       {
-        "t": "Un meilleur rendement à vie du système",
+        "t": "Transmettre un couple supérieur à un accouplement rigide de même encombrement",
         "p": 0
       },
       {
-        "t": "Rien, trop tendu vaut mieux que pas assez",
+        "t": "Supprimer la nécessité d'aligner les arbres",
         "p": 0
       },
       {
-        "t": "Un chant plus aigu, apprécié des mélomanes",
+        "t": "Augmenter la rigidité torsionnelle de la ligne d'arbre",
         "p": 0
       }
     ]
   },
   {
-    "q": "À quoi sert un accouplement élastique entre deux arbres ?",
+    "q": "Le contrôle de l'alignement d'un accouplement au comparateur consiste à :",
     "answers": [
       {
-        "t": "Augmenter le couple maximum transmissible",
+        "t": "Contrôler le faux-rond de chaque demi-accouplement séparément",
         "p": 0
       },
       {
-        "t": "Empêcher les arbres de se parler",
+        "t": "Contrôler le jeu axial du roulement côté accouplement",
         "p": 0
       },
       {
-        "t": "Compenser les petits désalignements et absorber les chocs",
+        "t": "Mesurer l'écart radial et l'écart facial en tournant les deux arbres ensemble",
         "p": 1
       },
       {
-        "t": "Remplacer tous les cardans en acier massif",
+        "t": "Comparer la température des deux paliers situés de part et d'autre",
         "p": 0
       }
     ]
   },
   {
-    "q": "Un comparateur au 1/100e permet de mesurer…",
+    "q": "Lors du montage d'un roulement, la force d'emmanchement doit s'appliquer :",
     "answers": [
       {
-        "t": "Des angles d'arbre",
+        "t": "Sur la bague extérieure, par l'intermédiaire du chapeau de palier",
         "p": 0
       },
       {
-        "t": "Des déplacements très faibles, de l'ordre de 0,01 mm",
+        "t": "Sur la bague qui reçoit l'ajustement serré (bague intérieure pour un montage sur arbre)",
         "p": 1
       },
       {
-        "t": "La dureté d'un acier",
+        "t": "Sur la cage, afin de répartir l'effort sur les éléments roulants",
         "p": 0
       },
       {
-        "t": "Le niveau sonore d'un roulement fatigué",
+        "t": "Indifféremment sur l'une des bagues, l'important étant la vitesse d'application",
         "p": 0
       }
     ]
   },
   {
-    "q": "Pour inverser le sens de rotation d'un moteur asynchrone triphasé, on…",
+    "q": "Un pignon de 75 dents entraîne une roue de 25 dents. La roue menée :",
     "answers": [
       {
-        "t": "Permute deux des trois phases d'alimentation",
-        "p": 1
-      },
-      {
-        "t": "Permute les trois phases en même temps",
+        "t": "Tourne 3 fois plus vite, avec un couple triplé",
         "p": 0
       },
       {
-        "t": "Change le condensateur permanent",
+        "t": "Tourne 3 fois moins vite, avec un couple triplé",
         "p": 0
       },
       {
-        "t": "Le supplie poliment, en français",
-        "p": 0
-      }
-    ]
-  },
-  {
-    "q": "Un acier très dur est en général…",
-    "answers": [
-      {
-        "t": "Plus résistant à absolument tout",
+        "t": "Tourne à la même vitesse, avec un couple réduit",
         "p": 0
       },
       {
-        "t": "Le meilleur choix pour les pièces soumises aux impacts",
-        "p": 0
-      },
-      {
-        "t": "Plus léger, c'est la même chose",
-        "p": 0
-      },
-      {
-        "t": "Moins tenace, donc plus fragile face aux chocs",
+        "t": "Tourne 3 fois plus vite, avec un couple divisé par trois",
         "p": 1
       }
     ]
   },
   {
-    "q": "L'état d'un roulement en service se surveille au mieux avec…",
+    "q": "L'analyse spectrale vibratoire d'un roulement permet de :",
     "answers": [
       {
-        "t": "Un thermomètre de cuisine",
-        "p": 0
-      },
-      {
-        "t": "Une analyse vibratoire (accéléromètre, spectres)",
+        "t": "Détecter et localiser les défauts naissants grâce à leurs fréquences caractéristiques",
         "p": 1
       },
       {
-        "t": "L'oreille et 30 ans d'expérience, seulement",
+        "t": "Mesurer directement la température des bagues en service",
         "p": 0
       },
       {
-        "t": "Un mètre ruban et un regard perçant",
+        "t": "Se substituer au contrôle dimensionnel après démontage",
+        "p": 0
+      },
+      {
+        "t": "Déterminer la viscosité de l'huile en service",
+        "p": 0
+      }
+    ]
+  },
+  {
+    "q": "Une consignation complète d'un équipement comprend obligatoirement :",
+    "answers": [
+      {
+        "t": "L'ouverture du disjoncteur général et une note laissée sur l'armoire",
+        "p": 0
+      },
+      {
+        "t": "La séparation de toutes les sources d'énergie, leur condamnation, l'étiquetage, puis la vérification de l'absence d'énergie",
+        "p": 1
+      },
+      {
+        "t": "La coupure de l'air comprimé uniquement, l'énergie électrique relevant d'un autre service",
+        "p": 0
+      },
+      {
+        "t": "Une décharge signée par l'opérateur présent sur la zone",
         "p": 0
       }
     ]
