@@ -327,6 +327,50 @@ body {
   }
 }
 
+/* Corrigé */
+
+.corrige {
+  margin-top: 28px;
+  text-align: left;
+}
+
+.corrige h3 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+.corrige-item {
+  border-left: 4px solid var(--accent);
+  background: #f6f7fd;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 12px 0;
+}
+
+.corrige-item .q {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.corrige-item p {
+  margin: 2px 0;
+  color: #4a4d7a;
+}
+
+.mauvaise {
+  color: #c0392b !important;
+}
+
+.bonne {
+  color: #1e8e5a !important;
+  font-weight: 600;
+}
+
+.parfait {
+  text-align: center;
+  font-size: 1.1rem;
+}
+
 /* Tableau d'honneur */
 
 table.classement {
