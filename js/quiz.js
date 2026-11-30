@@ -4,13 +4,11 @@
   const barre = document.querySelector(".progression .barre");
   const avancement = document.getElementById("avancement");
 
-  const reponsesDonnees = JSON.parse(
-    sessionStorage.getItem("reponses") || "[]"
-  );
+  const choix = JSON.parse(sessionStorage.getItem("choix") || "[]");
 
   function afficherQuestion(index) {
     if (index >= QUESTIONS.length) {
-      sessionStorage.setItem("reponses", JSON.stringify(reponsesDonnees));
+      sessionStorage.setItem("choix", JSON.stringify(choix));
       window.location.href = "resultat.html";
       return;
     }
@@ -22,22 +20,19 @@
       "Question " + (index + 1) + " / " + QUESTIONS.length;
     barre.style.width = (index / QUESTIONS.length) * 100 + "%";
 
-    question.answers.forEach(function (reponse) {
+    question.answers.forEach(function (reponse, numero) {
       const bouton = document.createElement("button");
       bouton.className = "reponse";
       bouton.type = "button";
       bouton.textContent = reponse.t;
       bouton.addEventListener("click", function () {
-        reponsesDonnees.push(reponse.p);
-        sessionStorage.setItem(
-          "reponses",
-          JSON.stringify(reponsesDonnees)
-        );
+        choix.push(numero);
+        sessionStorage.setItem("choix", JSON.stringify(choix));
         afficherQuestion(index + 1);
       });
       reponses.appendChild(bouton);
     });
   }
 
-  afficherQuestion(reponsesDonnees.length);
+  afficherQuestion(choix.length);
 })();
