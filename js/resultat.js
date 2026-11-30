@@ -3,7 +3,7 @@
   const score = reponses.reduce(function (total, points) {
     return total + points;
   }, 0);
-  const maximum = QUESTIONS.length * 3;
+  const maximum = QUESTIONS.length;
 
   const grade =
     GRADES.find(function (g) {

@@ -42,7 +42,7 @@
     .addEventListener("click", function () {
       if (
         window.confirm(
-          "Effacer tout le tableau d'honneur ? Les conneries, elles, resteront."
+          "Effacer tout le tableau d'honneur ? Les bricolages douteux, eux, resteront."
         )
       ) {
         localStorage.removeItem("honneur");
